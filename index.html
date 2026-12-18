@@ -8,7 +8,7 @@
 
 <meta property="og:title" content="Pixel Patch">
 <meta property="og:description" content="A cozy, pixel-art farming game for iOS, out now. Grow, harvest, sell, repeat.">
-<meta property="og:image" content="https://pixelpatch.games/hero.png">
+<meta property="og:image" content="https://pixelpatch.games/assets/showcase/og_en.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -208,6 +208,16 @@
   #zhHint[hidden] { display: none; }
   #zhHint a { color: #13200d; font-weight: 900; }
   #zhHint button { background: none; border: 0; color: #13200d; font-size: 18px; line-height: 1; cursor: pointer; padding: 0 4px; }
+
+  /* ---- showcase: the game in motion, then screenshots ---- */
+  .showcase { background: #142214; border-bottom: 2px solid #243516; padding: 44px 0 40px; }
+  .showcase h2 { margin-top: 0; }
+  .phone { width: 252px; margin: 0 auto; border: 9px solid #0d1508; border-radius: 38px; background: #0d1508; box-shadow: 0 10px 30px rgba(0,0,0,.55), 0 0 0 2px #3c5322; overflow: hidden; line-height: 0; }
+  .phone video { width: 100%; height: auto; display: block; border-radius: 28px; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 34px 20px 8px; margin: 0 auto; max-width: 1100px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: #3c5322 transparent; }
+  .shots img { flex: 0 0 auto; height: 400px; width: auto; border-radius: 14px; border: 2px solid #3c5322; scroll-snap-align: center; background: #243516; }
+  @media (max-width: 560px) { .shots img { height: 340px; } }
+  @media (min-width: 1000px) { .shots { justify-content: safe center; } }
 </style>
 </head>
 <body>
@@ -248,6 +258,28 @@
   </div>
 </div>
 
+<section class="showcase" aria-label="See it in action">
+  <h2>See it in action</h2>
+  <div class="phone">
+    <video id="demo" autoplay muted loop playsinline preload="metadata" poster="/assets/showcase/preview_en.jpg" aria-label="A short look at Pixel Patch: planting, harvesting, animals, market orders and farm cats">
+      <source src="/assets/showcase/preview_en.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="shots">
+    <img src="/assets/showcase/en_1_cats.jpg" alt="A stray cat moves onto the farm" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/en_2_giant.jpg" alt="A giant crop growing across the field" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/en_3_animals.jpg" alt="Hens, goats, cows and pigs on the animal farm" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/en_4_market.jpg" alt="Market Orders from the neighbors" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/en_5_local.jpg" alt="Taiwanese specialty crops in the Collection Book" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/en_6_mutation.jpg" alt="A golden crop mutation" width="540" height="1170" loading="lazy">
+  </div>
+</section>
+<script>
+  (function () {   // people who ask for less motion get a still frame they can start themselves
+    var v = document.getElementById('demo');
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.pause(); v.removeAttribute('autoplay'); v.controls = true; }
+  })();
+</script>
 <div class="wrap">
   <p class="lede">
     Pixel Patch is a cozy, pixel-art farming game. Plant seeds, water them, watch them grow,

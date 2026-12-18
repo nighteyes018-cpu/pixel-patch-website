@@ -8,7 +8,7 @@
 
 <meta property="og:title" content="Pixel Patch：療癒種田遊戲">
 <meta property="og:description" content="iOS 像素風療癒種田遊戲，現已上架。種植、收穫、販售、重複。">
-<meta property="og:image" content="https://pixelpatch.games/hero.png">
+<meta property="og:image" content="https://pixelpatch.games/assets/showcase/og_zh.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
@@ -205,6 +205,16 @@
   .tagline { letter-spacing: 3px; }
   .card.wide { grid-column: 1 / -1; }
   footer .links a { display: inline-block; white-space: nowrap; }
+
+  /* ---- showcase: the game in motion, then screenshots ---- */
+  .showcase { background: #142214; border-bottom: 2px solid #243516; padding: 44px 0 40px; }
+  .showcase h2 { margin-top: 0; }
+  .phone { width: 252px; margin: 0 auto; border: 9px solid #0d1508; border-radius: 38px; background: #0d1508; box-shadow: 0 10px 30px rgba(0,0,0,.55), 0 0 0 2px #3c5322; overflow: hidden; line-height: 0; }
+  .phone video { width: 100%; height: auto; display: block; border-radius: 28px; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 34px 20px 8px; margin: 0 auto; max-width: 1100px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: #3c5322 transparent; }
+  .shots img { flex: 0 0 auto; height: 400px; width: auto; border-radius: 14px; border: 2px solid #3c5322; scroll-snap-align: center; background: #243516; }
+  @media (max-width: 560px) { .shots img { height: 340px; } }
+  @media (min-width: 1000px) { .shots { justify-content: safe center; } }
 </style>
 </head>
 <body>
@@ -229,6 +239,28 @@
   </div>
 </div>
 
+<section class="showcase" aria-label="看看遊戲怎麼玩">
+  <h2>看看遊戲怎麼玩</h2>
+  <div class="phone">
+    <video id="demo" autoplay muted loop playsinline preload="metadata" poster="/assets/showcase/preview_zh.jpg" aria-label="Pixel Patch 短片：種植、收穫、動物、市集訂單和農場貓咪">
+      <source src="/assets/showcase/preview_zh.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="shots">
+    <img src="/assets/showcase/zh_1_cats.jpg" alt="流浪貓住進你的農場" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/zh_2_giant.jpg" alt="農田裡長出巨大作物" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/zh_3_animals.jpg" alt="養雞、羊、牛和豬的動物區" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/zh_4_market.jpg" alt="鄰居的市集訂單" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/zh_5_local.jpg" alt="圖鑑裡的台灣在地作物" width="540" height="1170" loading="lazy">
+    <img src="/assets/showcase/zh_6_mutation.jpg" alt="黃金作物突變" width="540" height="1170" loading="lazy">
+  </div>
+</section>
+<script>
+  (function () {   // people who ask for less motion get a still frame they can start themselves
+    var v = document.getElementById('demo');
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.pause(); v.removeAttribute('autoplay'); v.controls = true; }
+  })();
+</script>
 <div class="wrap">
   <p class="lede">
     Pixel Patch 是一款像素風的療癒種田遊戲。播種、澆水、看著作物慢慢長大，再把收成拿到市集賣掉。一切都照你自己的步調來，沒有壓力，不玩的時候也不會有東西一直吵你。
