@@ -63,4 +63,16 @@
   <url>
     <loc>https://pixelpatch.games/zh-tw/privacy/</loc>
   </url>
+  <url>
+    <loc>https://pixelpatch.games/cat-maker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/cat-maker/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/cat-maker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/cat-maker/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/cat-maker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/cat-maker/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/cat-maker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/cat-maker/"/>
+  </url>
 </urlset>
