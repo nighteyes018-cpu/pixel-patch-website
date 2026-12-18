@@ -285,6 +285,14 @@
   .card .t { color: #ffd54f; font-weight: 800; font-size: 14px; margin-bottom: 6px; }
   .card .d { color: #cfe0b8; font-size: 13.5px; }
 
+  .quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 8px; }
+  @media (max-width: 560px) { .quotes { grid-template-columns: 1fr; } }
+  .quotes blockquote { margin: 0; }
+  .quotes .q { color: #f1f8e9; font-size: 14.5px; margin: 0 0 8px; }
+  .quotes .by { color: #8fa87e; font-size: 12.5px; margin: 0; }
+  .quotes .stars { color: #ffd54f; letter-spacing: 2px; }
+  .quotesMore { margin: 0 0 22px; font-size: 13.5px; }
+  .quotesMore a { color: #9ad0f0; }
   .faq { display: grid; gap: 10px; margin-bottom: 8px; }
   .faq .q { color: #ffd54f; font-weight: 800; font-size: 14px; margin: 0 0 4px; }
   .faq .a { color: #cfe0b8; font-size: 13.5px; margin: 0; }
@@ -453,6 +461,27 @@
       <div class="d">Pixel Patch is made by one developer who has lived in Taiwan for 17 years. Crops keep growing while you are away, so check in whenever you like.</div>
     </div>
   </div>
+
+  <h2>What players say</h2>
+  <div class="quotes">
+    <div class="card"><blockquote>
+      <p class="q">“Love this game Relaxing yet challenging Excellent for the young and my age group which is over 60. Stimulating the brain”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store review, South Africa</p>
+    </blockquote></div>
+    <div class="card"><blockquote>
+      <p class="q">“I don’t really play games, but this one is so cute. I love planting something and waiting to harvest it, and it doesn’t take much time. … Such a cute game, keep it up!”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store review, Taiwan · Translated from Chinese</p>
+    </blockquote></div>
+    <div class="card"><blockquote>
+      <p class="q">“Absolutely loving this little app”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store review, United Kingdom</p>
+    </blockquote></div>
+    <div class="card"><blockquote>
+      <p class="q">“Daily tasks don’t take long, but I’ll check them when I get a chance.”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store review, Taiwan</p>
+    </blockquote></div>
+  </div>
+  <p class="quotesMore">A few reviews from the App Store. <a href="https://apps.apple.com/app/id6801718756?see-all=reviews" target="_blank" rel="noopener">Read all reviews on the App Store →</a></p>
 
   <h2>Questions people ask</h2>
   <div class="faq">

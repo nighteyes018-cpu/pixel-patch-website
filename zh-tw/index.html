@@ -285,6 +285,14 @@
   .card .t { color: #ffd54f; font-weight: 800; font-size: 14px; margin-bottom: 6px; }
   .card .d { color: #cfe0b8; font-size: 13.5px; }
 
+  .quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 8px; }
+  @media (max-width: 560px) { .quotes { grid-template-columns: 1fr; } }
+  .quotes blockquote { margin: 0; }
+  .quotes .q { color: #f1f8e9; font-size: 14.5px; margin: 0 0 8px; }
+  .quotes .by { color: #8fa87e; font-size: 12.5px; margin: 0; }
+  .quotes .stars { color: #ffd54f; letter-spacing: 2px; }
+  .quotesMore { margin: 0 0 22px; font-size: 13.5px; }
+  .quotesMore a { color: #9ad0f0; }
   .faq { display: grid; gap: 10px; margin-bottom: 8px; }
   .faq .q { color: #ffd54f; font-weight: 800; font-size: 14px; margin: 0 0 4px; }
   .faq .a { color: #cfe0b8; font-size: 13.5px; margin: 0; }
@@ -427,6 +435,27 @@
       <div class="d">付一次就好。沒有廣告、沒有內購，也完全不收集任何個人資料。支援繁體中文、簡體中文、英文和西班牙文。</div>
     </div>
   </div>
+
+  <h2>玩家怎麼說</h2>
+  <div class="quotes">
+    <div class="card"><blockquote>
+      <p class="q">“平常不太玩遊戲，但這款很可愛，種下去等收成的模式讓人很喜歡，不用花很多時間，…很可愛的遊戲，加油！”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store 評論，台灣</p>
+    </blockquote></div>
+    <div class="card"><blockquote>
+      <p class="q">“也太可愛了吧😂”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store 評論，台灣</p>
+    </blockquote></div>
+    <div class="card"><blockquote>
+      <p class="q">“很喜歡這款遊戲，輕鬆又有挑戰性，適合年輕人，也適合我這個 60 歲以上的年齡層。可以刺激大腦。”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store 評論，南非 · 翻譯自英文</p>
+    </blockquote></div>
+    <div class="card"><blockquote>
+      <p class="q">“我真的很愛這個小遊戲。”</p>
+      <p class="by"><span class="stars" aria-label="5 stars">★★★★★</span> App Store 評論，英國 · 翻譯自英文</p>
+    </blockquote></div>
+  </div>
+  <p class="quotesMore">摘錄幾則 App Store 評論。 <a href="https://apps.apple.com/tw/app/id6801718756?see-all=reviews" target="_blank" rel="noopener">到 App Store 看所有評論 →</a></p>
 
   <h2>常見問題</h2>
   <div class="faq">
