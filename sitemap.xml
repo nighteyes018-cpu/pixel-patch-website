@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://pixelpatch.games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/press/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/press/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/press/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/press/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/press/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/press/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/changelog/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/changelog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/changelog/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/wallpapers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/wallpapers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/wallpapers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/wallpapers/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/wallpapers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/wallpapers/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/wallpapers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/wallpapers/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/farms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/farms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/farms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/farms/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/farms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/farms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/farms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/farms/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/privacy/</loc>
+  </url>
+</urlset>
