@@ -1,11 +1,11 @@
 # Pixel Patch
 
-> Pixel Patch is a cozy pixel-art farming game for iPhone, made solo in Kaohsiung, Taiwan. Plant, water, harvest and sell at your own pace. Pay once ($2.99), with no ads, no in-app purchases and no data collection.
+> Pixel Patch is a cozy pixel-art farming game for iPhone, made solo in Kaohsiung, Taiwan. Plant, water, harvest and sell at your own pace. Pay once ($4.99), with no ads, no in-app purchases and no data collection.
 
 ## Key facts
 
 - Platform: iPhone (iOS) today. An Android version is planned; a Steam version is in development, and iPad and Mac support will come with the Steam launch. No release dates yet.
-- Price: $2.99 USD, one-time purchase. No ads, no in-app purchases, no data collection.
+- Price: $4.99 USD, one-time purchase. No ads, no in-app purchases, no data collection.
 - Offline: works without an internet connection; crops, animals and orders keep progressing while you are away.
 - Languages: English, Traditional Chinese, Simplified Chinese, Spanish.
 - Setting: five farms around Taiwan (Kaohsiung, Taichung, Taipei, Lotus Lake, Penghu) with local crops such as Meinong white radish, Qishan banana and Lishan peaches.
