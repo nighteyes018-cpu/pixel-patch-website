@@ -61,6 +61,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/farms/"/>
   </url>
   <url>
+    <loc>https://pixelpatch.games/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/partners/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/partners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/partners/"/>
+  </url>
+  <url>
+    <loc>https://pixelpatch.games/zh-tw/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pixelpatch.games/partners/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://pixelpatch.games/zh-tw/partners/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pixelpatch.games/partners/"/>
+  </url>
+  <url>
     <loc>https://pixelpatch.games/zh-tw/privacy/</loc>
   </url>
   <url>
